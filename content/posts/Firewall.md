@@ -18,7 +18,7 @@ Most opportunities for success begin with failure, at least in my experience, an
 When purchasing my compute node, the seller included a Silicom ATT-V150 that had originally been created for AT&T. It was a great deal overall, other than the fact that I needed to purchase an uncommon power cable to use it. 
 
 
-![Silicom ATT-V150 Image ](/blog/images/ATT-V150.png)
+![Silicom ATT-V150 Image ](/blog/images/ATT-V150.webp)
 
 At first glance, it looked promising. The front panel had multiple ports, including two SFP+ cages, and the hardware itself was solid for a small firewall: 4 cores, 8 GB of memory, and 64 GB of storage. For OPNsense, that would be more than enough. 
 
@@ -85,7 +85,7 @@ Once I ruled out the cheapest option of virtualization, it became clearer. If I 
 
 With those criteria in mind, I began scanning used marketplaces for a device that met my requirements as well as my budget. After a few weeks of watching listings, I found the right candidate.
 
-![VMware Edge 640 Seller Listing Image and Title](/blog/images/FirewallListingImage.png)
+![VMware Edge 640 Seller Listing Image and Title](/blog/images/FirewallListingImage.webp)
 
 Enter, the VMware Edge 640, equipped with:
 
@@ -109,7 +109,7 @@ It was not the deciding factor in my purchase, but it adds credibility to the fa
 
 My final topology is designed to be simple, but intentional. 
 
-![Diagram of my current network setup](/blog/images/FirewallDiagram.png)
+![Diagram of my current network setup](/blog/images/FirewallDiagram.webp)
 
 The internet connection starts through my family's ISP router. Instead of using my firewall to replace it, I treat it as an upstream device and use port forwarding rules to expose WireGuard to my lab firewall. This allows me to enable remote access without any disruption. 
 
@@ -156,7 +156,7 @@ In a rack closet, this would not matter. On a desk in a bedroom, it certainly di
 
 After living with the noise level for a few days, I determined it was slightly too loud to be acceptable long term. 
 
-![Replacement Noctua Fan (40x40x10)](/blog/images/40x40x10fan.png)
+![Replacement Noctua Fan (40x40x10)](/blog/images/40x40x10fan.webp)
 
 I purchased two 40x40x10 Noctua replacement fans. With this upgrade I expected a similar experience to every other fan change I've done, plug and play. When powering on the appliance, the new fans would spin briefly and then stop. 
 

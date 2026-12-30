@@ -11,7 +11,7 @@ My lab had run on a single subnet since the first time I set up OPNsense, 10.10.
 
 ![Flat LAN diagram ](/blog/images/lan-before.png)
 
-So, the plan: three VLANs, mgmt, services and untrusted. That was adjusted during the migration by adding a fourth, admin. The argument for the addition is just that the devices used for management should not share a subnet with the management plane, mainly because those devices require different access. It is the same setup I saw at two different organisations during my internships, which made sense when I was the one making the VLANs.
+So, the plan: three VLANs, mgmt, services and untrusted. That was adjusted during the migration by adding a fourth, admin. The argument for the addition is just that the devices used for management should not share a subnet with the management plane, mainly because those devices require different access. It is the same setup I saw at two different organizations during my internships, which made sense when I was the one making the VLANs.
 
 ## The Zone Map
 
@@ -27,7 +27,7 @@ I want to note two smaller decisions that were made. VLAN 1 still exists, empty,
 
 The switch was the first stop, with nine ports, five of which are in use.
 
-![Write up per-port on managed switch](/blog/images/switch-diagram.png)
+![Write up per-port on managed switch](/blog/images/switch-diagram.webp)
 
 Port 1 carries the UniFi U6+ with PoE enabled. The AP's management is the untagged traffic, and the wireless clients arrive tagged based on how they authenticated. This is also where PPSK came in. The AP broadcasts one SSID, with different passphrases for different VLANs. In the end there were two keys, IoT to VLAN 30 and admin to VLAN 40. I did not want a pile of SSIDs, and a RADIUS server would have been an interesting detour, but given time constraints, PPSK gave me what I needed.
 
@@ -130,7 +130,7 @@ The fix was to put the phone back on the untrusted key and reach my services ove
 
 With SNAT on, tailnet devices reach internal devices by presenting as the firewall instead of their own address. That sounds harmless until you notice the traffic then matches the rule that lets the firewall send anything. Every rule on the tailnet tab of the firewall was restricting the wrong IPs. This meant that the ACL list in Headscale was the only restriction left, and the Proxmox guest firewalls were being reached by a source they never allowed.
 
-Disabling SNAT fixed it, with one source NAT rule in the other direction so traffic from the lab still leaves from an address the ACL recognises. Two lessons came with it. Approving routes replaces the whole list, so the full set goes in every time, and the policy is checked before the service is restarted.
+Disabling SNAT fixed it, with one source NAT rule in the other direction so traffic from the lab still leaves from an address the ACL recognizes. Two lessons came with it. Approving routes replaces the whole list, so the full set goes in every time, and the policy is checked before the service is restarted.
 
 ## The VLAN Nobody Configured
 
