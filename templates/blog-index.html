@@ -2,12 +2,15 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>Blog — Markham Daly</title>
+  <title>{{INDEX_TITLE}} — Markham Daly</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#4a4d51" />
+  <meta name="description" content="Notes from the home lab and from working in email security." />
+  <link rel="alternate" type="application/rss+xml" title="Markham Daly" href="/feed.xml" />
 
   <style>
     :root{
-      --bg: #5f6367; --bg2:#565a5e; --bg3:#6a6e72;
+      --bg: #4a4d51; --bg2:#43464a; --bg3:#55585c;
       --text:#f3eadb; --muted: rgba(243,234,219,0.78); --accent: rgba(243,234,219,0.92);
       --max: 980px;
       --line: rgba(243,234,219,0.22);
@@ -15,8 +18,8 @@
     body{
       margin:0; color:var(--text);
       background:
-    radial-gradient(1600px 900px at 50% -30%, rgba(255,255,255,0.06), transparent 70%),
-    radial-gradient(1400px 900px at 80% 20%, rgba(255,255,255,0.04), transparent 72%),
+    radial-gradient(1600px 900px at 50% -30%, rgba(255,255,255,0.045), transparent 70%),
+    radial-gradient(1400px 900px at 80% 20%, rgba(255,255,255,0.03), transparent 72%),
     var(--bg);
       font-family:"Avenir Next", Avenir, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       line-height:1.65; letter-spacing:0.2px;
@@ -36,8 +39,9 @@ body{
 
     header{
       position:sticky; top:0; z-index:20;
-      background: rgba(95,99,103,0.78);
+      background: rgba(74,77,81,0.78);
       backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(243,234,219,0.10);
     }
     .nav-wrap{
       max-width: var(--max);
@@ -54,8 +58,7 @@ body{
       transition: color 140ms ease, transform 140ms ease;
     }
     .nav-link::after{
-      content:"";
-      position:absolute; left:0; bottom:-6px;
+      content:""; position:absolute; left:0; bottom:-6px;
       width:100%; height:1px;
       background: rgba(243,234,219,0.0);
       transform: scaleX(0);
@@ -71,7 +74,7 @@ body{
       transform: scaleX(1);
       background: rgba(243,234,219,0.65);
     }
-    .sep{ color: rgba(243,234,219,0.40); user-select:none; transform: translateY(-1px); }
+    .sep{ color: rgba(243,234,219,0.55); user-select:none; transform: translateY(-1px); }
 
     main{
       max-width: var(--max);
@@ -103,8 +106,10 @@ body{
 
 .post .meta{
   margin-top: 6px;
-  color: rgba(243,234,219,0.58);
+  color: rgba(243,234,219,0.78);
   font-size: 0.9rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
 }
 
 .post .desc{
@@ -116,9 +121,60 @@ body{
   margin-right: auto;
 }
 
+.pagelabel{
+  margin: 10px auto 0;
+  color: rgba(243,234,219,0.78);
+  font-size: 0.92rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.pagelabel:empty{ display: none; }
+
+.pagenav{
+  margin: 30px auto 0;
+  max-width: 760px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  color: rgba(243,234,219,0.78);
+  font-size: 0.98rem;
+}
+
+.pagenav a{
+  color: var(--accent);
+  text-decoration: none;
+  padding: 6px 2px;
+}
+
+.pagenav a:hover{ text-decoration: underline; }
+
+.pagenav .pagecount{
+  color: rgba(243,234,219,0.78);
+  font-size: 0.92rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.feedlink{
+  margin-top: 26px;
+  font-size: 0.9rem;
+}
+
+.feedlink a{
+  color: var(--muted);
+  text-decoration: none;
+  border-bottom: 1px solid var(--line);
+}
+
+.feedlink a:hover{ color: var(--accent); }
+
    footer{
   margin-top: auto;             
-  background: rgba(95,99,103,0.78);
+  background: rgba(74,77,81,0.78);
   backdrop-filter: blur(10px);
   border-top: 1px solid rgba(243,234,219,0.12);
 
@@ -129,12 +185,12 @@ body{
 }
 
 footer a{
-  color: rgba(243,234,219,0.52);
+  color: rgba(243,234,219,0.78);
   text-decoration: none;
 }
 
 footer a:hover{
-  color: rgba(243,234,219,0.78);
+  color: rgba(243,234,219,0.92);
 }
 
 
@@ -155,12 +211,17 @@ footer a:hover{
   </header>
 
   <main>
-    <h1>Blog</h1>
-    <p>This is the blog section, here I will add things I'm working on such as homelab.. <br> or whatever else is worth posting <br> Enjoy!</p>
+    <h1>{{INDEX_TITLE}}</h1>
+    <div class="pagelabel">{{INDEX_LABEL}}</div>
+    <p>Notes from the home lab and from working in email security. Longer write ups, mostly about infrastructure, authentication and firewall design. Newest first.</p>
 
     <div class="postlist">
       {{POSTS}}
     </div>
+
+    {{INDEX_NAV}}
+
+    <p class="feedlink"><a href="/feed.xml">RSS feed</a></p>
   </main>
 
   <footer>

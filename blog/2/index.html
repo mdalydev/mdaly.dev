@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Blog (Page 2) — Markham Daly</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#4a4d51" />
+  <meta name="description" content="Notes from the home lab and from working in email security." />
+  <link rel="alternate" type="application/rss+xml" title="Markham Daly" href="/feed.xml" />
+
+  <style>
+    :root{
+      --bg: #4a4d51; --bg2:#43464a; --bg3:#55585c;
+      --text:#f3eadb; --muted: rgba(243,234,219,0.78); --accent: rgba(243,234,219,0.92);
+      --max: 980px;
+      --line: rgba(243,234,219,0.22);
+    }
+    body{
+      margin:0; color:var(--text);
+      background:
+    radial-gradient(1600px 900px at 50% -30%, rgba(255,255,255,0.045), transparent 70%),
+    radial-gradient(1400px 900px at 80% 20%, rgba(255,255,255,0.03), transparent 72%),
+    var(--bg);
+      font-family:"Avenir Next", Avenir, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height:1.65; letter-spacing:0.2px;
+    }
+
+    html, body { height: 100%; }
+
+body{
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+    main{
+    flex: 1;   
+}
+
+    header{
+      position:sticky; top:0; z-index:20;
+      background: rgba(74,77,81,0.78);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(243,234,219,0.10);
+    }
+    .nav-wrap{
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 18px 18px;
+      display:flex; justify-content:center; align-items:center; gap:18px;
+    }
+    .nav-link{
+      color: var(--muted);
+      text-decoration:none;
+      font-size:0.98rem;
+      padding:6px 2px;
+      position:relative;
+      transition: color 140ms ease, transform 140ms ease;
+    }
+    .nav-link::after{
+      content:""; position:absolute; left:0; bottom:-6px;
+      width:100%; height:1px;
+      background: rgba(243,234,219,0.0);
+      transform: scaleX(0);
+      transform-origin:center;
+      transition: transform 160ms ease, background 160ms ease;
+    }
+    .nav-link:hover{
+      color: var(--accent);
+      transform: translateY(-1px);
+      text-shadow: 0 0 18px rgba(243,234,219,0.18);
+    }
+    .nav-link:hover::after{
+      transform: scaleX(1);
+      background: rgba(243,234,219,0.65);
+    }
+    .sep{ color: rgba(243,234,219,0.55); user-select:none; transform: translateY(-1px); }
+
+    main{
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 68px 18px 40px;
+      text-align:center;
+    }
+    h1{ margin:0; font-size: clamp(2.0rem, 3.0vw, 2.8rem); font-weight:650; }
+    p{ margin: 14px auto 0; max-width: 70ch; color: var(--muted); }
+
+      .postlist{
+  margin: 32px auto 0;
+  max-width: 760px;
+  text-align: center;       
+}
+
+.post{
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.post a{
+  color: var(--accent);
+  text-decoration: none;
+  font-size: 1.1rem;
+}
+
+.post a:hover{ text-decoration: underline; }
+
+.post .meta{
+  margin-top: 6px;
+  color: rgba(243,234,219,0.78);
+  font-size: 0.9rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.post .desc{
+  margin-top: 10px;
+  color: rgba(243,234,219,0.78);
+  font-size: 0.98rem;
+  max-width: 62ch;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.pagelabel{
+  margin: 10px auto 0;
+  color: rgba(243,234,219,0.78);
+  font-size: 0.92rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.pagelabel:empty{ display: none; }
+
+.pagenav{
+  margin: 30px auto 0;
+  max-width: 760px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  color: rgba(243,234,219,0.78);
+  font-size: 0.98rem;
+}
+
+.pagenav a{
+  color: var(--accent);
+  text-decoration: none;
+  padding: 6px 2px;
+}
+
+.pagenav a:hover{ text-decoration: underline; }
+
+.pagenav .pagecount{
+  color: rgba(243,234,219,0.78);
+  font-size: 0.92rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.feedlink{
+  margin-top: 26px;
+  font-size: 0.9rem;
+}
+
+.feedlink a{
+  color: var(--muted);
+  text-decoration: none;
+  border-bottom: 1px solid var(--line);
+}
+
+.feedlink a:hover{ color: var(--accent); }
+
+   footer{
+  margin-top: auto;             
+  background: rgba(74,77,81,0.78);
+  backdrop-filter: blur(10px);
+  border-top: 1px solid rgba(243,234,219,0.12);
+
+  padding: 12px 18px;
+  text-align: center;
+  font-size: 0.82rem;
+  line-height: 1.2;
+}
+
+footer a{
+  color: rgba(243,234,219,0.78);
+  text-decoration: none;
+}
+
+footer a:hover{
+  color: rgba(243,234,219,0.92);
+}
+
+
+  
+
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a class="nav-link" href="/">Home</a>
+      <span class="sep">|</span>
+      <a class="nav-link" href="/markham_daly.pdf" target="_blank" rel="noopener">Resume</a>
+      <span class="sep">|</span>
+      <a class="nav-link" href="/blog/">Blog</a>
+    </div>
+  </header>
+
+  <main>
+    <h1>Blog (Page 2)</h1>
+    <div class="pagelabel">Page 2 of 2</div>
+    <p>Notes from the home lab and from working in email security. Longer write ups, mostly about infrastructure, authentication and firewall design. Newest first.</p>
+
+    <div class="postlist">
+      <div class="post">
+  <div><a href="/blog/whypmandcd/">Why I Chose Proxmox and What I learned About Compute Decisions</a></div>
+  <div class="meta">2026/02/04</div>
+  <div class="desc">This post further discusses why Proxmox was chosen for my compute node, how my current setup looks and why I made the decisions I did.</div>
+</div>
+<div class="post">
+  <div><a href="/blog/homelabintro/">Home Lab Intro</a></div>
+  <div class="meta">2026/01/16</div>
+  <div class="desc">This post will go through my upcoming home lab project (what, why, challenges, with what, how)</div>
+</div>
+<div class="post">
+  <div><a href="/blog/whoami/">Whoami</a></div>
+  <div class="meta">2026/01/14</div>
+  <div class="desc">Brief introduction to myself + the blog</div>
+</div>
+<div class="post">
+  <div><a href="/blog/firstpost/">First Post</a></div>
+  <div class="meta">2026/01/07</div>
+  <div class="desc">Initial testing post!</div>
+</div>
+    </div>
+
+    <nav class="pagenav">
+  <a href="/blog/">Newer</a>
+  <span class="pagecount">Page 2 of 2</span>
+  <span></span>
+</nav>
+
+    <p class="feedlink"><a href="/feed.xml">RSS feed</a></p>
+  </main>
+
+  <footer>
+    <a href="/mitty/" target="_blank" rel="noopener">© <span id="year"></span> Markham Daly</a>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

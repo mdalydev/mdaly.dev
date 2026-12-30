@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Markham Daly</title>
+    <link>https://mdaly.dev/blog/</link>
+    <description>Notes from the home lab and from working in email security.</description>
+    <language>en</language>
+    <item>
+      <title>Implementing VLANs - The War on Flat Networks</title>
+      <link>https://mdaly.dev/blog/vlans/</link>
+      <guid>https://mdaly.dev/blog/vlans/</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description>One flat /24 moved to four VLANs, a firewall that enforces them, and a tailnet that carries real source addresses. This post covers the design, port map, rule tables, and the issues along the way.</description>
+    </item>
+    <item>
+      <title>DMARC in Practice, Implementation Challenges and Mitigations</title>
+      <link>https://mdaly.dev/blog/dmarc-in-practice-implementation-challenges-and-mitigations/</link>
+      <guid>https://mdaly.dev/blog/dmarc-in-practice-implementation-challenges-and-mitigations/</guid>
+      <pubDate>Sat, 07 Nov 2026 00:00:00 GMT</pubDate>
+      <description>An exploration of DMARC, its role in email authentication, and the practical challenges organizations face during implementation. This essay examines the technical foundations of DMARC, common barriers to enforcement, strategies for overcoming them, and the security threats present beyond implementation.</description>
+    </item>
+    <item>
+      <title>How I Use AI as an Early Career Email Security Analyst</title>
+      <link>https://mdaly.dev/blog/ai-use-so-far-at-sendmarc/</link>
+      <guid>https://mdaly.dev/blog/ai-use-so-far-at-sendmarc/</guid>
+      <pubDate>Sat, 23 May 2026 00:00:00 GMT</pubDate>
+      <description>AI can be used to answer for you, or you can use it to support the things you&#039;re responsible for. This post discusses how I&#039;ve used it during my time getting started in Email Security.</description>
+    </item>
+    <item>
+      <title>WireGuard and Remote Access in My Home Lab</title>
+      <link>https://mdaly.dev/blog/wireguard/</link>
+      <guid>https://mdaly.dev/blog/wireguard/</guid>
+      <pubDate>Fri, 13 Mar 2026 00:00:00 GMT</pubDate>
+      <description>This post walks through a challenge I faced in my home lab, the solution I chose, and how it came together.</description>
+    </item>
+    <item>
+      <title>Why &amp; How My Home Lab Gained a Subnet</title>
+      <link>https://mdaly.dev/blog/firewall/</link>
+      <guid>https://mdaly.dev/blog/firewall/</guid>
+      <pubDate>Thu, 19 Feb 2026 00:00:00 GMT</pubDate>
+      <description>From a failed AT&amp;T appliance experiment to a firewall I&#039;m proud of, this post describes the decisions, obstacles, and lessons learned while implementing OPNsense in my home lab.</description>
+    </item>
+    <item>
+      <title>Why I Chose Proxmox and What I learned About Compute Decisions</title>
+      <link>https://mdaly.dev/blog/whypmandcd/</link>
+      <guid>https://mdaly.dev/blog/whypmandcd/</guid>
+      <pubDate>Wed, 04 Feb 2026 00:00:00 GMT</pubDate>
+      <description>This post further discusses why Proxmox was chosen for my compute node, how my current setup looks and why I made the decisions I did.</description>
+    </item>
+    <item>
+      <title>Home Lab Intro</title>
+      <link>https://mdaly.dev/blog/homelabintro/</link>
+      <guid>https://mdaly.dev/blog/homelabintro/</guid>
+      <pubDate>Fri, 16 Jan 2026 00:00:00 GMT</pubDate>
+      <description>This post will go through my upcoming home lab project (what, why, challenges, with what, how)</description>
+    </item>
+    <item>
+      <title>Whoami</title>
+      <link>https://mdaly.dev/blog/whoami/</link>
+      <guid>https://mdaly.dev/blog/whoami/</guid>
+      <pubDate>Wed, 14 Jan 2026 00:00:00 GMT</pubDate>
+      <description>Brief introduction to myself + the blog</description>
+    </item>
+    <item>
+      <title>First Post</title>
+      <link>https://mdaly.dev/blog/firstpost/</link>
+      <guid>https://mdaly.dev/blog/firstpost/</guid>
+      <pubDate>Wed, 07 Jan 2026 00:00:00 GMT</pubDate>
+      <description>Initial testing post!</description>
+    </item>
+  </channel>
+</rss>

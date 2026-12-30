@@ -1,5 +1,5 @@
 ---
-title: "Implementing VLANs: The War on Flat Networks"
+title: Implementing VLANs - The War on Flat Networks
 date: 2026/12/29
 description: One flat /24 moved to four VLANs, a firewall that enforces them, and a tailnet that carries real source addresses. This post covers the design, port map, rule tables, and the issues along the way.
 ---

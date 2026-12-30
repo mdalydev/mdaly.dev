@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://mdaly.dev/</loc></url>
+  <url><loc>https://mdaly.dev/blog/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://mdaly.dev/blog/2/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://mdaly.dev/blog/vlans/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://mdaly.dev/blog/dmarc-in-practice-implementation-challenges-and-mitigations/</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://mdaly.dev/blog/ai-use-so-far-at-sendmarc/</loc><lastmod>2026-05-23</lastmod></url>
+  <url><loc>https://mdaly.dev/blog/wireguard/</loc><lastmod>2026-03-13</lastmod></url>
+  <url><loc>https://mdaly.dev/blog/firewall/</loc><lastmod>2026-02-19</lastmod></url>
+  <url><loc>https://mdaly.dev/blog/whypmandcd/</loc><lastmod>2026-02-04</lastmod></url>
+  <url><loc>https://mdaly.dev/blog/homelabintro/</loc><lastmod>2026-01-16</lastmod></url>
+  <url><loc>https://mdaly.dev/blog/whoami/</loc><lastmod>2026-01-14</lastmod></url>
+  <url><loc>https://mdaly.dev/blog/firstpost/</loc><lastmod>2026-01-07</lastmod></url>
+</urlset>
