@@ -5,7 +5,7 @@
   <title>Markham Daly</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#4a4d51" />
-  <meta name="description" content="Markham Daly, cybersecurity analyst working in email security, DNS analysis, IT risk and infrastructure security." />
+  <meta name="description" content="Markham Daly, email security analyst at Sendmarc. DMARC implementations, SPF and DKIM alignment, DNS troubleshooting, and a documented home lab." />
 
   <style>
     :root{
@@ -117,16 +117,12 @@
       display: inline-block;
     }
 
-    .roleline .pipe{
-      color: rgba(243,234,219,0.40);
-      padding: 0 10px;
-    }
-
-    .subtitle{
-      margin: 22px auto 0;
-      max-width: 76ch;
+    .lede{
+      margin: 24px auto 0;
+      max-width: 74ch;
       color: var(--muted);
-      font-size: 1.06rem;
+      font-size: 1.1rem;
+      line-height: 1.6;
     }
 
     .divider{
@@ -140,10 +136,14 @@
 
     .bio{
       margin: 0 auto;
-      max-width: 76ch;
+      max-width: 74ch;
       color: rgba(243,234,219,0.88);
       font-size: 1.02rem;
+      text-align: left;
     }
+
+    .bio p{ margin: 0 0 14px; }
+    .bio p:last-child{ margin-bottom: 0; }
 
     .section-title{
       margin: 46px 0 14px;
@@ -153,23 +153,23 @@
       color: rgba(243,234,219,0.78);
     }
 
-    .focus-grid{
+    .work{
       margin: 0 auto;
-      max-width: 860px;
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 12px;
+      max-width: 78ch;
+      text-align: left;
     }
 
-    .focus-card{
+    .work-item{
       padding: 16px 18px;
       border: 1px solid rgba(243,234,219,0.14);
       background: var(--panel);
       border-radius: 14px;
-      text-align: left;
+      margin-bottom: 12px;
     }
 
-    .focus-card strong{
+    .work-item:last-child{ margin-bottom: 0; }
+
+    .work-item strong{
       display: block;
       color: var(--accent);
       font-size: 1.02rem;
@@ -177,18 +177,39 @@
       font-weight: 650;
     }
 
-    .focus-card span{
+    .work-item span{
       display: block;
-      color: rgba(243,234,219,0.78);
-      font-size: 0.94rem;
-      line-height: 1.55;
+      color: rgba(243,234,219,0.82);
+      font-size: 0.97rem;
+      line-height: 1.6;
     }
+
+    .work-item a,
+    .plain a{
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .plain{
+      margin: 0 auto;
+      max-width: 74ch;
+      text-align: left;
+      color: rgba(243,234,219,0.82);
+      font-size: 0.97rem;
+      padding: 0;
+      list-style: none;
+    }
+
+    .plain li{ margin-bottom: 8px; }
+    .plain li:last-child{ margin-bottom: 0; }
 
     .note{
       margin: 0 auto;
-      max-width: 76ch;
-      color: rgba(243,234,219,0.78);
-      font-size: 0.98rem;
+      max-width: 74ch;
+      color: rgba(243,234,219,0.82);
+      font-size: 0.97rem;
+      text-align: left;
     }
 
     .contact-row{
@@ -207,8 +228,10 @@
       border-radius: 999px;
       cursor: pointer;
       font-size: 1.0rem;
+      text-decoration: none;
       transition: transform 140ms ease, background 140ms ease, border-color 140ms ease;
       min-width: 260px;
+      display: inline-block;
     }
 
     .copy-chip:hover{
@@ -245,13 +268,8 @@
       text-shadow: 0 0 16px rgba(243,234,219,0.18);
     }
 
-    @media (max-width: 760px){
-      .focus-grid{ grid-template-columns: 1fr; }
-    }
-
     @media (max-width: 520px){
       main{ padding-top: 62px; }
-      .roleline .pipe{ padding: 0 6px; }
       .copy-chip{ min-width: 0; width: 100%; }
     }
   </style>
@@ -271,49 +289,50 @@
   <main>
     <h1>Markham Daly</h1>
 
-    <div class="roleline">
-      Cybersecurity Analyst <span class="pipe">|</span> Email Security <span class="pipe">|</span> IT Risk
-    </div>
+    <div class="roleline">Email security analyst at Sendmarc</div>
 
-    <p class="subtitle">
-      Cybersecurity analyst with hands on experience across email security, DNS analysis, IT risk, vulnerability assessment and infrastructure security. My work has included DMARC, SPF and DKIM analysis, DNS and deliverability support, port security compliance exposure, penetration testing with ZAP and Nmap, and network segmentation through both enterprise observation and self hosted lab work.
+    <p class="lede">
+      I work in email security. Most of my week goes into DMARC implementations: sender discovery, SPF and DKIM alignment, DNS troubleshooting, and moving organisations from monitoring toward enforcement. Accounts I work with hold more than a hundred domains.
     </p>
 
     <div class="divider"></div>
 
-    <p class="bio">
-      I am focused on strengthening my technical foundation across security domains, on communicating clearly with both technical and non technical people, and on growing into consulting and engineering roles where technical depth, judgment and communication matter.
-    </p>
+    <div class="bio">
+      <p>A large part of my work is customer facing, on calls and in presales, and that is the part I am strongest at. Reading the headers is half the job. The other half is telling the person who owns the mailbox what failed, why it failed, and what it costs to leave it alone.</p>
+      <p>That combination is the one I am building a career on: technical depth, clear communication, and the judgement to know which of the two a situation needs.</p>
+    </div>
 
-    <div class="section-title">Current focus</div>
-    <div class="focus-grid">
-      <div class="focus-card">
+    <div class="section-title">What I work on</div>
+    <div class="work">
+      <div class="work-item">
         <strong>Email security</strong>
-        <span>DMARC policy enforcement, sender discovery, DNS troubleshooting, and email authentication alignment.</span>
+        <span>DMARC policy and enforcement, sender discovery and categorisation, SPF and DKIM alignment, DNS troubleshooting. I have written about the practical reasons DMARC projects stall: <a href="/blog/dmarc-in-practice-implementation-challenges-and-mitigations/">DMARC in Practice</a>.</span>
       </div>
-      <div class="focus-card">
+      <div class="work-item">
         <strong>Infrastructure security</strong>
-        <span>Home lab networking, firewall design, segmentation, WireGuard, and practical systems administration.</span>
+        <span>A home lab I designed and run: Proxmox, a dedicated OPNsense firewall, VLAN segmentation, WireGuard remote access, 10GbE switching and automated backups. Documented, including the parts that did not work the first time: <a href="/blog/firewall/">Why and How My Home Lab Gained a Subnet</a>.</span>
       </div>
-      <div class="focus-card">
-        <strong>Risk and compliance</strong>
-        <span>Exposure to Coast Guard cyber guidance, security grant planning, IT risk concepts, and control focused thinking.</span>
-      </div>
-      <div class="focus-card">
-        <strong>Client communication</strong>
-        <span>Technical support, customer success, sales collaboration, and translating complex issues into clear next steps.</span>
+      <div class="work-item">
+        <strong>Automation and AI</strong>
+        <span>I design small tools that remove pieces of my own job: a Claude Skill with Python tools against the Sendmarc API, an MCP workflow that pulls only the four DNS signals worth reading out of a bulk domain check, and a sender categorisation workflow tested against data that had already been categorised by hand. I build these with heavy AI assistance. The design, the judgement about what to look at, and the verification are mine.</span>
       </div>
     </div>
 
+    <div class="section-title">Background</div>
+    <ul class="plain">
+      <li>B.S. Cybersecurity, University at Albany, GPA 3.86</li>
+      <li>CompTIA Security+ and Network+</li>
+      <li>Security internships at Port Tampa Bay and the Port of Albany: vulnerability assessment of internal web applications with OWASP ZAP and Nmap, technical documentation, and support for a FEMA cybersecurity grant application under Coast Guard cyber guidance.</li>
+      <li>Two years at Keeler Mercedes-Benz diagnosing and explaining vehicle technology to customers.</li>
+    </ul>
+
     <div class="section-title">Beyond security</div>
-    <p class="note">
-      Training and fitness, guitar and music, hiking and camping, travel and nature, landscape photography, golf, and building systems and home labs.
-    </p>
+    <p class="note">Guitar, fitness, hiking, landscape photography, golf.</p>
 
     <div class="section-title">Contact</div>
     <div class="contact-row">
       <button class="copy-chip" type="button" data-copy="markham@mdaly.dev">markham@mdaly.dev</button>
-      <button class="copy-chip" type="button" data-copy="med4090">Discord: med4090</button>
+      <a class="copy-chip" href="https://linkedin.com/in/markhamdaly" target="_blank" rel="noopener">linkedin.com/in/markhamdaly</a>
     </div>
 
     <div class="toast" id="toast"></div>
