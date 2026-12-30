@@ -44,19 +44,6 @@
       isolation: isolate;
     }
 
-    body::before{
-      content:"";
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      z-index: -1;
-
-      background:
-        radial-gradient(1600px 900px at 50% -30%, rgba(255,255,255,0.045), transparent 70%),
-        radial-gradient(1400px 900px at 80% 20%, rgba(255,255,255,0.03), transparent 72%);
-      opacity: 0.95;
-    }
-
     header{
       position: sticky;
       top: 0;
@@ -234,22 +221,28 @@
       justify-content: space-between;
       align-items: center;
       gap: 12px;
-      color: rgba(243,234,219,0.78);
-      font-size: 0.98rem;
+      font-family: "SF Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+      font-size: 0.95rem;
     }
 
-    .pagenav a{
+    .pagenav a.term{
       color: var(--accent);
       text-decoration: none;
       padding: 6px 2px;
+      white-space: nowrap;
     }
 
-    .pagenav a:hover{ text-decoration: underline; }
+    .pagenav a.term::before{
+      content: "$ ";
+      color: rgba(243,234,219,0.55);
+    }
+
+    .pagenav a.term:hover{ text-decoration: underline; }
 
     .pagenav .pagecount{
-      color: rgba(243,234,219,0.78);
-      font-size: 0.92rem;
-      letter-spacing: 0.08em;
+      color: rgba(243,234,219,0.55);
+      font-size: 0.82rem;
+      letter-spacing: 0.1em;
       text-transform: uppercase;
     }
 
@@ -316,7 +309,7 @@
 
     </article>
 
-    <nav class="pagenav"><a href="/blog/">All posts</a></nav>
+    <nav class="pagenav"><a class="term" href="/blog/">cd /home/mdaly/blog</a></nav>
   </main>
 
   <footer>

@@ -117,13 +117,13 @@ function indexUrl(n) {
 
 function buildPostNav(slug, n, total) {
   if (total === 1) {
-    return `<nav class="pagenav"><a href="/blog/">All posts</a></nav>`;
+    return `<nav class="pagenav"><a class="term" href="/blog/">cd /home/mdaly/blog</a></nav>`;
   }
 
   const parts = [];
-  parts.push(n > 1 ? `<a href="${pageUrl(slug, n - 1)}">Previous</a>` : `<span></span>`);
+  parts.push(n > 1 ? `<a class="term" href="${pageUrl(slug, n - 1)}">cd ..</a>` : `<span></span>`);
   parts.push(`<span class="pagecount">Part ${n} of ${total}</span>`);
-  parts.push(n < total ? `<a href="${pageUrl(slug, n + 1)}">Next</a>` : `<a href="/blog/">All posts</a>`);
+  parts.push(n < total ? `<a class="term" href="${pageUrl(slug, n + 1)}">cd /home/mdaly/page${n + 1}</a>` : `<a class="term" href="/blog/">cd /home/mdaly/blog</a>`);
 
   return `<nav class="pagenav">\n  ${parts.join("\n  ")}\n</nav>`;
 }
@@ -132,9 +132,9 @@ function buildIndexNav(n, total) {
   if (total === 1) return "";
 
   const parts = [];
-  parts.push(n > 1 ? `<a href="${indexUrl(n - 1)}">Newer</a>` : `<span></span>`);
+  parts.push(n > 1 ? `<a class="term" href="${indexUrl(n - 1)}">cd ..</a>` : `<span></span>`);
   parts.push(`<span class="pagecount">Page ${n} of ${total}</span>`);
-  parts.push(n < total ? `<a href="${indexUrl(n + 1)}">Older</a>` : `<span></span>`);
+  parts.push(n < total ? `<a class="term" href="${indexUrl(n + 1)}">cd /home/mdaly/page${n + 1}</a>` : `<a class="term" href="/">cd /home/mdaly</a>`);
 
   return `<nav class="pagenav">\n  ${parts.join("\n  ")}\n</nav>`;
 }

@@ -32,20 +32,6 @@
       min-height: 100vh;
       display: flex;
       flex-direction: column;
-      position: relative;
-      isolation: isolate;
-    }
-
-    body::before{
-      content:"";
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      z-index: -1;
-      background:
-        radial-gradient(1600px 900px at 50% -30%, rgba(255,255,255,0.06), transparent 70%),
-        radial-gradient(1400px 900px at 80% 20%, rgba(255,255,255,0.04), transparent 72%);
-      opacity: 0.95;
     }
 
     header{
@@ -101,7 +87,7 @@
     }
 
     .sep{
-      color: rgba(243,234,219,0.40);
+      color: rgba(243,234,219,0.55);
       user-select: none;
       transform: translateY(-1px);
     }
@@ -111,19 +97,19 @@
       max-width: var(--max);
       width: 100%;
       margin: 0 auto;
-      padding: 74px 18px 46px;
+      padding: 72px 18px 46px;
       text-align: center;
     }
 
     h1{
       margin: 0;
-      font-size: clamp(2.4rem, 3.6vw, 3.5rem);
+      font-size: clamp(2.2rem, 3.4vw, 3.2rem);
       font-weight: 650;
       letter-spacing: 0.3px;
     }
 
     .roleline{
-      margin: 10px auto 0;
+      margin: 12px auto 0;
       color: rgba(243,234,219,0.78);
       font-size: 0.9rem;
       letter-spacing: 0.08em;
@@ -137,10 +123,10 @@
     }
 
     .subtitle{
-      margin: 18px auto 0;
-      max-width: 84ch;
+      margin: 22px auto 0;
+      max-width: 76ch;
       color: var(--muted);
-      font-size: 1.08rem;
+      font-size: 1.06rem;
     }
 
     .divider{
@@ -154,13 +140,13 @@
 
     .bio{
       margin: 0 auto;
-      max-width: 84ch;
-      color: rgba(243,234,219,0.84);
+      max-width: 76ch;
+      color: rgba(243,234,219,0.88);
       font-size: 1.02rem;
     }
 
     .section-title{
-      margin: 42px 0 14px;
+      margin: 46px 0 14px;
       font-size: 0.82rem;
       letter-spacing: 0.18em;
       text-transform: uppercase;
@@ -176,10 +162,10 @@
     }
 
     .focus-card{
-      padding: 16px;
+      padding: 16px 18px;
       border: 1px solid rgba(243,234,219,0.14);
       background: var(--panel);
-      border-radius: 16px;
+      border-radius: 14px;
       text-align: left;
     }
 
@@ -188,117 +174,21 @@
       color: var(--accent);
       font-size: 1.02rem;
       margin-bottom: 4px;
+      font-weight: 650;
     }
 
     .focus-card span{
       display: block;
-      color: rgba(243,234,219,0.72);
+      color: rgba(243,234,219,0.78);
       font-size: 0.94rem;
       line-height: 1.55;
     }
 
-    .image-strip{
-      margin: 42px auto 0;
-      max-width: 900px;
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr 1fr;
-      gap: 12px;
-    }
-
-    .image-card{
-      min-height: 190px;
-      border-radius: 18px;
-      overflow: hidden;
-      border: 1px solid rgba(243,234,219,0.14);
-      background: rgba(243,234,219,0.06);
-      box-shadow: 0 18px 48px rgba(0,0,0,0.16);
-    }
-
-    .image-card.tall{
-      grid-row: span 2;
-      min-height: 392px;
-      position: relative;
-    }
-
-    .featured-arrow{
-      position: absolute;
-      top: 50%;
-      transform: translateY(-50%);
-      z-index: 5;
-      width: 40px;
-      height: 40px;
-      border-radius: 999px;
-      border: 1px solid rgba(243,234,219,0.32);
-      background: rgba(0,0,0,0.42);
-      color: rgba(243,234,219,0.95);
-      cursor: pointer;
-      font-size: 1.35rem;
-      line-height: 1;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      transition: background 140ms ease, border-color 140ms ease, transform 140ms ease;
-    }
-
-    .featured-arrow:hover{
-      background: rgba(0,0,0,0.62);
-      border-color: rgba(243,234,219,0.52);
-      transform: translateY(-50%) scale(1.04);
-    }
-
-    .featured-arrow.left{ left: 14px; }
-    .featured-arrow.right{ right: 14px; }
-
-    .image-card img{
-      width: 100%;
-      height: 100%;
-      display: block;
-      object-fit: cover;
-      object-position: center center;
-      opacity: 0.92;
-      transition: transform 260ms ease, opacity 260ms ease;
-    }
-
-    .featured-photo{
-      transition: opacity 500ms ease, transform 260ms ease;
-    }
-
-    .featured-photo.fade-out{
-      opacity: 0;
-    }
-
-    .image-card:hover img{
-      transform: scale(1.025);
-      opacity: 1;
-    }
-
-    ul.points{
-      list-style: none;
-      padding: 0;
+    .note{
       margin: 0 auto;
-      max-width: 860px;
-      display: flex;
-      gap: 10px;
-      justify-content: center;
-      flex-wrap: wrap;
-      color: rgba(243,234,219,0.84);
-      font-size: 0.98rem;
-    }
-
-    ul.points li{
-      display: inline-block;
-      padding: 9px 13px;
-      border: 1px solid rgba(243,234,219,0.16);
-      background: rgba(243,234,219,0.045);
-      border-radius: 999px;
-    }
-
-    .contact-title{
-      margin: 44px 0 14px;
-      font-size: 0.82rem;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
+      max-width: 76ch;
       color: rgba(243,234,219,0.78);
+      font-size: 0.98rem;
     }
 
     .contact-row{
@@ -357,16 +247,12 @@
 
     @media (max-width: 760px){
       .focus-grid{ grid-template-columns: 1fr; }
-      .image-strip{ grid-template-columns: 1fr 1fr; }
-      .image-card.tall{ grid-row: span 1; min-height: 220px; }
     }
 
     @media (max-width: 520px){
       main{ padding-top: 62px; }
       .roleline .pipe{ padding: 0 6px; }
       .copy-chip{ min-width: 0; width: 100%; }
-      .image-strip{ grid-template-columns: 1fr; }
-      .image-card, .image-card.tall{ min-height: 230px; }
     }
   </style>
 </head>
@@ -419,38 +305,12 @@
       </div>
     </div>
 
-    <div class="image-strip" aria-label="Personal and professional photos">
-      <div class="image-card tall">
-        <img class="featured-photo" id="featuredPhoto" src="/Images/image-homepage/hike.jpeg" alt="Hiking in the mountains" style="object-position: 70% center;">
-        <button class="featured-arrow left" type="button" aria-label="Previous featured photo" onclick="changeFeaturedPhoto(-1)">‹</button>
-        <button class="featured-arrow right" type="button" aria-label="Next featured photo" onclick="changeFeaturedPhoto(1)">›</button>
-      </div>
-      <div class="image-card">
-        <img src="/Images/image-homepage/boat.jpeg" alt="Port security experience on the water">
-      </div>
-      <div class="image-card">
-        <img src="/Images/image-homepage/strat.jpeg" alt="Black electric guitar">
-      </div>
-      <div class="image-card">
-        <img src="/Images/image-homepage/ocean.jpeg" alt="Coastal landscape">
-      </div>
-      <div class="image-card">
-        <img src="/Images/image-homepage/conc.jpeg" alt="Candlelight concert">
-      </div>
-    </div>
-
     <div class="section-title">Beyond security</div>
-    <ul class="points">
-      <li>Training & fitness</li>
-      <li>Guitar & music</li>
-      <li>Hiking & camping</li>
-      <li>Travel & nature</li>
-      <li>Landscape photography</li>
-      <li>Golf</li>
-      <li>Building systems & home labs</li>
-    </ul>
+    <p class="note">
+      Training and fitness, guitar and music, hiking and camping, travel and nature, landscape photography, golf, and building systems and home labs.
+    </p>
 
-    <div class="contact-title">Contact me</div>
+    <div class="section-title">Contact</div>
     <div class="contact-row">
       <button class="copy-chip" type="button" data-copy="markham@mdaly.dev">markham@mdaly.dev</button>
       <button class="copy-chip" type="button" data-copy="med4090">Discord: med4090</button>
@@ -490,51 +350,6 @@
         }
       });
     });
-
-    const featuredPhoto = document.getElementById("featuredPhoto");
-    const featuredImages = [
-      {
-        src: "/Images/image-homepage/hike.jpeg",
-        alt: "Hiking in the mountains",
-        position: "70% center"
-      },
-      {
-        src: "/Images/image-homepage/times.jpeg",
-        alt: "Times Square with my girlfriend",
-        position: "center center"
-      }
-    ];
-    let featuredIndex = 0;
-
-    function updateFeaturedPhoto(){
-      if (!featuredPhoto) return;
-      const current = featuredImages[featuredIndex];
-      featuredPhoto.classList.add("fade-out");
-
-      setTimeout(() => {
-        featuredPhoto.src = current.src;
-        featuredPhoto.alt = current.alt;
-        featuredPhoto.style.objectPosition = current.position;
-        featuredPhoto.classList.remove("fade-out");
-      }, 220);
-    }
-
-    function changeFeaturedPhoto(direction){
-      featuredIndex += direction;
-
-      if (featuredIndex < 0) {
-        featuredIndex = featuredImages.length - 1;
-      }
-
-      if (featuredIndex >= featuredImages.length) {
-        featuredIndex = 0;
-      }
-
-      updateFeaturedPhoto();
-    }
-
-    updateFeaturedPhoto();
-
   </script>
 </body>
 </html>
